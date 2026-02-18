@@ -1,0 +1,10 @@
+# Build artifacts
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+code
+
+# Python cache in submission tools
+submit_acmoj/__pycache__/
+
